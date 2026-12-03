@@ -28,6 +28,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -91,6 +95,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 93
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 93
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -135,6 +143,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 93
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 93
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -169,6 +181,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -209,6 +225,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 370
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 370
     }
    ],
    "good_fit_section": "Rated scholastic sections by rating (FILLED, waitlist full)",
@@ -244,6 +264,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -278,6 +302,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -308,6 +336,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -344,6 +376,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": "Section A U1600",
@@ -379,6 +415,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": 4
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": 4
     }
    ],
@@ -432,6 +472,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 4
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 4
     }
    ],
    "good_fit_section": null,
@@ -464,6 +508,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -495,6 +543,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -525,6 +577,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -567,7 +623,7 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-december-open-2026-12-12",
    "entry_list_link": "https://austin-chess.com/events/agca-december-open-2026-12-12",
-   "registered_players": 32,
+   "registered_players": 34,
    "players_by_section": {
     "U800": 9,
     "U1200": 7,
@@ -579,7 +635,7 @@
    "fide_rated": false,
    "start_time": "2026-12-12T10:00:00-06:00",
    "end_time": "2026-12-12T20:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 32/110 spots taken (78 remaining); player cap 110; Current fee tier: regular; Registration open (on-site account login required); Eligibility: This is an open event, no age limits.; Players are allowed to play up within 100 rating points for a $0.50/point fee.; Guaranteed Prize Fund: $1,275",
+   "status_notes": "Entry list: Participants tab on detail page; 34/110 spots taken (76 remaining); player cap 110; Current fee tier: regular; Registration open (on-site account login required); Eligibility: This is an open event, no age limits.; Players are allowed to play up within 100 rating points for a $0.50/point fee.; Guaranteed Prize Fund: $1,275",
    "detail_url": "https://austin-chess.com/events/agca-december-open-2026-12-12",
    "key": "2026-12-12|AGCA December Open|austin-chess.com",
    "base": "agca december open",
@@ -589,11 +645,15 @@
     {
      "run": "2026-12-03",
      "registered_players": 32
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 34
     }
    ],
    "good_fit_section": "U1600 (1200-1599)",
    "popular_reasons": [
-    "32 registered"
+    "34 registered"
    ]
   },
   "2026-12-12|AGCA December Open|austinchesstournaments.com": {
@@ -614,7 +674,7 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-december-open-2026-12-12",
    "entry_list_link": "https://austin-chess.com/events/agca-december-open-2026-12-12",
-   "registered_players": 32,
+   "registered_players": 34,
    "players_by_section": {
     "U800": 9,
     "U1200": 7,
@@ -623,7 +683,7 @@
     "Open 2000+": 7
    },
    "uscf_rated": true,
-   "status_notes": "Cap 110; 32/110 taken. Guaranteed prize fund $1,275.",
+   "status_notes": "Cap 110; 34/110 taken. Guaranteed prize fund $1,275.",
    "detail_url": "https://www.austinchesstournaments.com/agca-december-open/",
    "key": "2026-12-12|AGCA December Open|austinchesstournaments.com",
    "base": "agca december open",
@@ -633,11 +693,15 @@
     {
      "run": "2026-12-03",
      "registered_players": 32
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 34
     }
    ],
    "good_fit_section": "U1600 (1200-1599)",
    "popular_reasons": [
-    "32 registered"
+    "34 registered"
    ]
   },
   "2026-12-12|December USCF Rated Chess Tournament|austinchesstournaments.com": {
@@ -668,6 +732,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -704,6 +772,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": 6
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": 6
     }
    ],
@@ -757,6 +829,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 6
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 6
     }
    ],
    "good_fit_section": null,
@@ -787,6 +863,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -829,7 +909,7 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
    "entry_list_link": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
-   "registered_players": 34,
+   "registered_players": 35,
    "players_by_section": {
     "Scholastic U700": 4,
     "Scholastic U1100": 7,
@@ -841,7 +921,7 @@
    "fide_rated": false,
    "start_time": "2026-12-19T10:00:00-06:00",
    "end_time": "2026-12-19T20:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 34/110 spots taken (76 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1900+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "Entry list: Participants tab on detail page; 35/110 spots taken (75 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1900+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
    "detail_url": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
    "key": "2026-12-19|AGCA December Scholastic & Open Tour #2|austin-chess.com",
    "base": "agca december scholastic & open tour",
@@ -851,11 +931,15 @@
     {
      "run": "2026-12-03",
      "registered_players": 34
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 35
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
    "popular_reasons": [
-    "34 registered"
+    "35 registered"
    ]
   },
   "2026-12-19|AGCA December Scholastic & Open Tour #2|austinchesstournaments.com": {
@@ -876,7 +960,7 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
    "entry_list_link": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
-   "registered_players": 34,
+   "registered_players": 35,
    "players_by_section": {
     "Scholastic U700": 4,
     "Scholastic U1100": 7,
@@ -885,7 +969,7 @@
     "Open 1900+": 4
    },
    "uscf_rated": true,
-   "status_notes": "Cap 110; 34/110 taken. Scholastic sections for age 18 and under.",
+   "status_notes": "Cap 110; 35/110 taken. Scholastic sections for age 18 and under.",
    "detail_url": "https://www.austinchesstournaments.com/agca-december-scholastic-open-tour-2/",
    "key": "2026-12-19|AGCA December Scholastic & Open Tour #2|austinchesstournaments.com",
    "base": "agca december scholastic & open tour",
@@ -895,11 +979,15 @@
     {
      "run": "2026-12-03",
      "registered_players": 34
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 35
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
    "popular_reasons": [
-    "34 registered"
+    "35 registered"
    ]
   },
   "2026-12-19|Chess Kidz Rock Holiday Tournament - at The Post|chess.jliptrap.us": {
@@ -932,6 +1020,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -962,6 +1054,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -1026,6 +1122,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 3
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 3
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -1062,6 +1162,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": "K-12 Elite (1200+) - kids at bottom of section",
@@ -1096,6 +1200,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": 85
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": 85
     }
    ],
@@ -1137,6 +1245,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 18
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 18
     }
    ],
    "good_fit_section": "Club U1300 (or Reserve 1300-1899 with +$50 play-up)",
@@ -1168,6 +1280,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -1204,6 +1320,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -1262,6 +1382,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 7
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 7
     }
    ],
    "good_fit_section": null,
@@ -1298,6 +1422,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 7
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 7
     }
    ],
    "good_fit_section": null,
@@ -1331,6 +1459,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": 0
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": 0
     }
    ],
@@ -1392,6 +1524,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1600 (1200-1599)",
@@ -1428,6 +1564,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1600 (1200-1599)",
@@ -1459,6 +1599,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -1489,6 +1633,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -1553,6 +1701,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 3
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 3
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -1583,6 +1735,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -1624,6 +1780,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -1658,6 +1818,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -1722,6 +1886,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 1
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 1
     }
    ],
    "good_fit_section": "U1600 (1200-1599)",
@@ -1754,6 +1922,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -1789,6 +1961,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -1819,6 +1995,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -1883,6 +2063,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
@@ -1914,6 +2098,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -1944,6 +2132,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2008,6 +2200,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -2039,6 +2235,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -2069,6 +2269,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2133,6 +2337,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
@@ -2163,6 +2371,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2195,6 +2407,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2232,6 +2448,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": "K-12 Elite (950-1299)",
@@ -2263,6 +2483,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -2293,6 +2517,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2357,6 +2585,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -2387,6 +2619,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2451,6 +2687,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 1
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 1
     }
    ],
    "good_fit_section": "U1600 (1200-1599)",
@@ -2482,6 +2722,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -2512,6 +2756,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2576,6 +2824,10 @@
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
@@ -2606,6 +2858,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2638,6 +2894,10 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
@@ -2668,6 +2928,10 @@
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
      "registered_players": null
     }
    ],
@@ -2700,10 +2964,21 @@
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-03T19:10Z",
+     "registered_players": null
     }
    ],
    "good_fit_section": null,
    "popular_reasons": []
   }
- }
+ },
+ "runs": [
+  {
+   "run": "2026-12-03T19:10Z",
+   "new": 0,
+   "sites_failed": []
+  }
+ ]
 }
