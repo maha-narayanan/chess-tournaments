@@ -573,7 +573,7 @@
      "amount": 30.0,
      "from": "2026-12-07T00:01:00-06:00"
     },
-    "current_tier": "regular",
+    "current_tier": "late",
     "member_discount_pct": 15.0,
     "play_up_fee_per_point": null
    },
@@ -806,7 +806,7 @@
      "amount": 75.0,
      "from": "2026-12-07T00:00:00-06:00"
     },
-    "current_tier": "regular",
+    "current_tier": "late",
     "member_discount_pct": 15.0,
     "play_up_fee_per_point": 0.5
    },
@@ -1220,7 +1220,7 @@
      "amount": 65.0,
      "from": "2026-12-14T00:00:00-06:00"
     },
-    "current_tier": "early_bird",
+    "current_tier": "regular",
     "member_discount_pct": 15.0,
     "play_up_fee_per_point": 0.5
    },
