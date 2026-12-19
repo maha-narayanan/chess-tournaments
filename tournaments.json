@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-03",
+ "last_run": "2026-12-19",
  "key_format": "date|name|site",
  "tournaments": {
   "2026-12-04|Poison Pawns 2026 Club Championship|chess.jliptrap.us": {
@@ -690,7 +690,7 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/wednesday-rapid-night-2-2026-12-16",
    "entry_list_link": "https://austin-chess.com/events/wednesday-rapid-night-2-2026-12-16",
-   "registered_players": 6,
+   "registered_players": 18,
    "players_by_section": {
     "Rapid": 6
    },
@@ -700,11 +700,15 @@
    "key": "2026-12-16|Wednesday Rapid Night 12/16/26|austinchesstournaments.com",
    "base": "wednesday rapid night",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 6
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 18
     }
    ],
    "good_fit_section": null,
@@ -783,10 +787,14 @@
    "key": "2026-12-18|Chess Studio December Championship|chess.jliptrap.us",
    "base": "chess studio december championship",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -813,49 +821,50 @@
      "amount": 40.0,
      "through": "2026-12-06T23:59:00-06:00"
     },
-    "regular": {
-     "amount": 50.0,
-     "from": "2026-12-06T23:59:00-06:00",
-     "until": "2026-12-14T00:00:00-06:00"
-    },
+    "regular": 50.0,
     "late": {
      "amount": 65.0,
      "from": "2026-12-14T00:00:00-06:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
    "entry_list_link": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
-   "registered_players": 34,
+   "registered_players": 110,
    "players_by_section": {
-    "Scholastic U700": 4,
-    "Scholastic U1100": 7,
-    "Scholastic U1500": 7,
-    "Scholastic U1900": 12,
-    "Section A: 1900+": 4
+    "Section A: 1900+": 15,
+    "Scholastic U1900": 21,
+    "Scholastic U1500": 26,
+    "Scholastic U1100": 23,
+    "Scholastic U700": 25
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2026-12-19T10:00:00-06:00",
    "end_time": "2026-12-19T20:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 34/110 spots taken (76 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1900+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "110/110 spots; full=True; registration_closed=True",
    "detail_url": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
    "key": "2026-12-19|AGCA December Scholastic & Open Tour #2|austin-chess.com",
    "base": "agca december scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 34
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 110
     }
    ],
-   "good_fit_section": "Scholastic U1500 (1100-1499)",
+   "good_fit_section": "Scholastic U1500",
    "popular_reasons": [
-    "34 registered"
+    "110 registered",
+    "filling fast: 34 -> 110 since 2026-12-03",
+    "limited/filling: 110/110 spots; full=True; registration_closed=True",
+    "recurring; past edition had 93 players"
    ]
   },
   "2026-12-19|AGCA December Scholastic & Open Tour #2|austinchesstournaments.com": {
@@ -876,7 +885,7 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
    "entry_list_link": "https://austin-chess.com/events/agca-december-scholastic-open-tour-2-2026-12-19",
-   "registered_players": 34,
+   "registered_players": 110,
    "players_by_section": {
     "Scholastic U700": 4,
     "Scholastic U1100": 7,
@@ -885,21 +894,28 @@
     "Open 1900+": 4
    },
    "uscf_rated": true,
-   "status_notes": "Cap 110; 34/110 taken. Scholastic sections for age 18 and under.",
+   "status_notes": "110/110 FULL (per austin-chess.com)",
    "detail_url": "https://www.austinchesstournaments.com/agca-december-scholastic-open-tour-2/",
    "key": "2026-12-19|AGCA December Scholastic & Open Tour #2|austinchesstournaments.com",
    "base": "agca december scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 34
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 110
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
    "popular_reasons": [
-    "34 registered"
+    "110 registered",
+    "filling fast: 34 -> 110 since 2026-12-03",
+    "limited/filling: 110/110 FULL (per austin-chess.com)",
+    "recurring; past edition had 93 players"
    ]
   },
   "2026-12-19|Chess Kidz Rock Holiday Tournament - at The Post|chess.jliptrap.us": {
@@ -927,10 +943,14 @@
    "key": "2026-12-19|Chess Kidz Rock Holiday Tournament - at The Post|chess.jliptrap.us",
    "base": "chess kidz rock holiday tournament - at the post",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -958,10 +978,14 @@
    "key": "2026-12-21|Bellaire Winter Scholastic - Chess Center, Bellaire|chess.jliptrap.us",
    "base": "bellaire winter scholastic - chess center, bellaire",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -988,48 +1012,48 @@
      "amount": 40.0,
      "through": "2026-12-27T23:59:00-06:00"
     },
-    "regular": {
-     "amount": 50.0,
-     "from": "2026-12-27T23:59:00-06:00",
-     "until": "2027-01-04T00:00:00-06:00"
-    },
+    "regular": 50.0,
     "late": {
      "amount": 65.0,
      "from": "2027-01-04T00:00:00-06:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-january-scholastic-open-tour-1-2027-01-09",
    "entry_list_link": "https://austin-chess.com/events/agca-january-scholastic-open-tour-1-2027-01-09",
-   "registered_players": 3,
+   "registered_players": 27,
    "players_by_section": {
-    "Scholastic U600": 2,
-    "Scholastic U1000": 0,
-    "Scholastic U1400": 0,
-    "Scholastic U1800": 0,
-    "1800+": 1
+    "1800+": 8,
+    "Scholastic U1800": 6,
+    "Scholastic U1400": 7,
+    "Scholastic U1000": 2,
+    "Scholastic U600": 4
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-01-09T10:00:00-06:00",
    "end_time": "2027-01-09T19:30:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 3/110 spots taken (107 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1800+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "27/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-january-scholastic-open-tour-1-2027-01-09",
    "key": "2027-01-09|AGCA January Scholastic & Open Tour #1|austin-chess.com",
    "base": "agca january scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 3
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 27
     }
    ],
-   "good_fit_section": "Scholastic U1400 (1000-1399)",
-   "popular_reasons": []
+   "good_fit_section": "Scholastic U1400",
+   "popular_reasons": [
+    "filling fast: 3 -> 27 since 2026-12-03"
+   ]
   },
   "2027-01-09|Cedar Park January Scholastic Tournament|austinchesstournaments.com": {
    "site": "austinchesstournaments.com",
@@ -1045,28 +1069,36 @@
     "K-3 U400"
    ],
    "time_control": "4 rounds G/25;d5",
-   "entry_fee": "Early $35 before noon Dec 9, 2026; Regular $45 before noon Dec 23, 2026; Late $55 before noon Jan 8, 2027 (regular/late only if spots remain)",
-   "registration_deadline": "2027-01-08 12:00 (noon)",
+   "entry_fee": {
+    "early": 35,
+    "regular_until_2026-12-23": 45,
+    "late_until_2027-01-08": 55
+   },
+   "registration_deadline": "2027-01-08",
    "registration_link": "https://forms.gle/XCVARs1mSENRcFNE6",
    "entry_list_link": "https://drive.google.com/drive/folders/10MOXZERjPfH48Hqo88hZ1M5g_8oBLtH6?usp=sharing",
    "registered_players": null,
    "players_by_section": null,
    "uscf_rated": true,
-   "status_notes": "Capped at 120 students (waitlist of 10-20 after full); organizer says past events filled before early entry ended. Entry list in Google Drive folder blocked by proxy.",
+   "status_notes": "Cap 120 students; past events filled; waitlist mentioned; registration open as of 12/19",
    "detail_url": "https://www.austinchesstournaments.com/cedar-park-january-2027-scholastic/",
    "key": "2027-01-09|Cedar Park January Scholastic Tournament|austinchesstournaments.com",
    "base": "cedar park january scholastic tournament",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
    "good_fit_section": "K-12 Elite (1200+) - kids at bottom of section",
    "popular_reasons": [
-    "limited/filling: filled"
+    "limited/filling: Cap 120 students; past events filled; waitlist mentioned; registration open as of 12/19"
    ]
   },
   "2027-01-09|Wharton Academy Scholastic|chess.jliptrap.us": {
@@ -1087,21 +1119,26 @@
    "registered_players": 85,
    "players_by_section": null,
    "uscf_rated": true,
-   "status_notes": "Entry list last updated with entries received November 29 (85 entries).",
+   "status_notes": "Tournament FILLED; waiting list FILLED; no at-site entries",
    "detail_url": "https://chess.jliptrap.us/hca27wdla1.htm",
    "key": "2027-01-09|Wharton Academy Scholastic|chess.jliptrap.us",
    "base": "wharton academy scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": 85
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": 85
     }
    ],
    "good_fit_section": "Rated scholastic sections by rating",
    "popular_reasons": [
-    "85 registered"
+    "85 registered",
+    "limited/filling: Tournament FILLED; waiting list FILLED; no at-site entries"
    ]
   },
   "2027-01-15|2027 Austin Winter Open - 1/15/27-1/18/27|austinchesstournaments.com": {
@@ -1109,22 +1146,27 @@
    "date": "2027-01-15",
    "end_date": "2027-01-18",
    "name": "2027 Austin Winter Open - 1/15/27-1/18/27",
-   "location": "Courtyard by Marriott Austin Pflugerville and Pflugerville Conference Center, 16100 Impact Way, Pflugerville, TX 78660",
+   "location": "Courtyard by Marriott Austin Pflugerville / Pflugerville Conference Center, 16100 Impact Way, Pflugerville, TX",
    "sections": [
-    "Championship 1900+ (FIDE rated; 1800-1899 play up +$50)",
-    "Reserve 1300-1899 (1200-1299 play up +$50)",
-    "Club U1300"
+    "Championship 1900+ (FIDE)",
+    "Reserve 1300-1899 (1200-1299 +$50)",
+    "Club U1300",
+    "Mixed Doubles"
    ],
-   "time_control": "7 rounds G/90+30 (3-day schedule round 1 G/60+10); 4-day and 3-day schedules",
-   "entry_fee": "$109 early bird through Sat 12/12/2026 11:59pm; $129 through Sat 1/9/2027; $149 through Thu 1/14/2027; $175 on Fri 1/15/2027 and onsite if space available; titled players free with advance registration; $10 off for hotel guests",
-   "registration_deadline": "Online through 2027-01-15; onsite if space available",
-   "registration_link": "https://www.austinchesstournaments.com/product/2027-austin-winter-open-registration/",
+   "time_control": "G/90;+30, 7SS (3-day R1 G/60;+10)",
+   "entry_fee": {
+    "by_2027-01-09": 129,
+    "2027-01-10_to_01-14": 149,
+    "onsite": 175
+   },
+   "registration_deadline": "2027-01-14",
+   "registration_link": "http://austinchesstournaments.com/2027-austin-winter-open-registration",
    "entry_list_link": "https://www.austinchesstournaments.com/2027-austin-winter-open-entries/",
-   "registered_players": 18,
+   "registered_players": 95,
    "players_by_section": {
-    "Championship": 3,
-    "Reserve": 12,
-    "Club": 3
+    "Championship": 25,
+    "Reserve": 46,
+    "Club": 24
    },
    "uscf_rated": true,
    "status_notes": "Limit 120 per section. Prize fund stated inconsistently ($6200 guaranteed in overview, $6500 100% guaranteed in prizes section, $6600+ on list page). Top section FIDE rated.",
@@ -1132,15 +1174,22 @@
    "key": "2027-01-15|2027 Austin Winter Open - 1/15/27-1/18/27|austinchesstournaments.com",
    "base": "austin winter open - -",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 18
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 95
     }
    ],
    "good_fit_section": "Club U1300 (or Reserve 1300-1899 with +$50 play-up)",
-   "popular_reasons": []
+   "popular_reasons": [
+    "95 registered",
+    "filling fast: 18 -> 95 since 2026-12-03"
+   ]
   },
   "2027-01-23|Open Section at Paragon 1/23/27|austinchesstournaments.com": {
    "site": "austinchesstournaments.com",
@@ -1164,10 +1213,14 @@
    "key": "2027-01-23|Open Section at Paragon 1/23/27|austinchesstournaments.com",
    "base": "open section at paragon",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1200,10 +1253,14 @@
    "key": "2027-01-23|Paragon Scholastic 1/23/27|austinchesstournaments.com",
    "base": "paragon scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1227,41 +1284,39 @@
      "amount": 120.0,
      "through": "2026-12-27T23:59:00-06:00"
     },
-    "regular": {
-     "amount": 150.0,
-     "from": "2026-12-27T23:59:00-06:00",
-     "until": "2027-01-24T23:59:00-06:00"
-    },
+    "regular": 150.0,
     "late": {
      "amount": 200.0,
      "from": "2027-01-24T23:59:00-06:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 2.0
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-fide-winter-open-2027-2027-01-29",
    "entry_list_link": "https://austin-chess.com/events/agca-fide-winter-open-2027-2027-01-29",
-   "registered_players": 7,
+   "registered_players": 13,
    "players_by_section": {
-    "U2000": 5,
-    "2000+": 2
+    "2000+": 4,
+    "U2000": 9
    },
    "uscf_rated": true,
    "fide_rated": true,
    "start_time": "2027-01-29T18:00:00-06:00",
    "end_time": "2027-01-31T20:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 7/64 spots taken (57 remaining); player cap 64; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: First 4 GMs to register get hotel conditions! 1600+ Rating Requirement Unless Playup Fee Paid. GM/IM/WGM/WIM entry refunded upon all rounds played.; Players are allowed to play up within 100 rating points for a $2.00/point fee.; First 4 GMs to register get hotel conditions; GM/IM/WGM/WIM entry refunded upon all rounds played; first prize $2000 guaranteed",
+   "status_notes": "13/64 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-fide-winter-open-2027-2027-01-29",
    "key": "2027-01-29|AGCA FIDE Winter Open 2027|austin-chess.com",
    "base": "agca fide winter open",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 7
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 13
     }
    ],
    "good_fit_section": null,
@@ -1282,22 +1337,26 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-fide-winter-open-2027-2027-01-29",
    "entry_list_link": "https://austin-chess.com/events/agca-fide-winter-open-2027-2027-01-29",
-   "registered_players": 7,
+   "registered_players": 13,
    "players_by_section": {
     "2000+": 2,
     "U2000": 5
    },
    "uscf_rated": true,
-   "status_notes": "Cap 64; 7/64 taken. $5100 guaranteed prize fund ($2000 1st). GM/IM/WGM/WIM entry refunded; first 4 GMs get hotel conditions.",
+   "status_notes": "Cap 64; 13/64 taken (per austin-chess.com 12/19). $5100 guaranteed prize fund ($2000 1st). GM/IM/WGM/WIM entry refunded; first 4 GMs get hotel conditions.",
    "detail_url": "https://www.austinchesstournaments.com/2026-agca-winter-open/",
    "key": "2027-01-29|AGCA FIDE Winter Open|austinchesstournaments.com",
    "base": "agca fide winter open",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 7
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 13
     }
    ],
    "good_fit_section": null,
@@ -1327,17 +1386,21 @@
    "key": "2027-01-30|27 th Klein Winter Scholastic at Klein High School|chess.jliptrap.us",
    "base": "th klein winter scholastic at klein high school",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": 0
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": 0
     }
    ],
    "good_fit_section": "Rated scholastic sections by rating / Advanced (~1200+)",
    "popular_reasons": [
     "27th annual, HCA says it will probably fill",
-    "limited/filling: probably FILL"
+    "limited/filling: \"This tournament will probably FILL well before these deadline dates.\" Entry list currently shows no entries (not updated regularly until one week before)."
    ]
   },
   "2027-01-30|AGCA Winter Scholastic 2027|austin-chess.com": {
@@ -1357,44 +1420,42 @@
      "amount": 90.0,
      "through": "2026-12-27T23:59:00-06:00"
     },
-    "regular": {
-     "amount": 120.0,
-     "from": "2026-12-27T23:59:00-06:00",
-     "until": "2027-01-24T23:59:00-06:00"
-    },
+    "regular": 120.0,
     "late": {
      "amount": 150.0,
      "from": "2027-01-24T23:59:00-06:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 1.0
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
    "entry_list_link": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
-   "registered_players": 0,
+   "registered_players": 4,
    "players_by_section": {
-    "Scholastic U1200": 0,
-    "Scholastic U1600": 0
+    "Scholastic U1600": 0,
+    "Scholastic U1200": 4
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-01-30T10:00:00-06:00",
    "end_time": "2027-01-31T20:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 0/48 spots taken (48 remaining); player cap 48; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Scholastic sections only and 700+ rating requirement unless Playup Fee paid. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $1.00/point fee.",
+   "status_notes": "4/48 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
    "key": "2027-01-30|AGCA Winter Scholastic 2027|austin-chess.com",
    "base": "agca winter scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 4
     }
    ],
-   "good_fit_section": "Scholastic U1600 (1200-1599)",
+   "good_fit_section": "Scholastic U1600",
    "popular_reasons": []
   },
   "2027-01-30|AGCA Winter Scholastic|austinchesstournaments.com": {
@@ -1412,22 +1473,26 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
    "entry_list_link": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
-   "registered_players": 0,
+   "registered_players": 4,
    "players_by_section": {
     "Scholastic U1200": 0,
     "Scholastic U1600": 0
    },
    "uscf_rated": true,
-   "status_notes": "Cap 48; 0/48 taken. Age 18 and under; 700+ rating requirement unless play-up fee paid.",
+   "status_notes": "Cap 48; 4/48 taken (12/19). Age 18 and under; 700+ rating requirement unless play-up fee paid.",
    "detail_url": "https://www.austinchesstournaments.com/agca-winter-scholastic/",
    "key": "2027-01-30|AGCA Winter Scholastic|austinchesstournaments.com",
    "base": "agca winter scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 4
     }
    ],
    "good_fit_section": "Scholastic U1600 (1200-1599)",
@@ -1454,10 +1519,14 @@
    "key": "2027-01-30|Chess Studio January Scholastic|chess.jliptrap.us",
    "base": "chess studio january scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1485,10 +1554,14 @@
    "key": "2027-01-31|Houston Family Team Championship 2027|chess.jliptrap.us",
    "base": "houston family team championship",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1515,47 +1588,45 @@
      "amount": 40.0,
      "through": "2027-01-24T23:59:00-06:00"
     },
-    "regular": {
-     "amount": 50.0,
-     "from": "2027-01-24T23:59:00-06:00",
-     "until": "2027-02-01T00:00:00-06:00"
-    },
+    "regular": 50.0,
     "late": {
      "amount": 65.0,
      "from": "2027-02-01T00:00:00-06:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-february-scholastic-open-tour-1-2027-02-06",
    "entry_list_link": "https://austin-chess.com/events/agca-february-scholastic-open-tour-1-2027-02-06",
-   "registered_players": 3,
+   "registered_players": 6,
    "players_by_section": {
-    "Scholastic U600": 3,
-    "Scholastic U1000": 0,
-    "Scholastic U1400": 0,
+    "1800+": 2,
     "Scholastic U1800": 0,
-    "1800+": 0
+    "Scholastic U1400": 0,
+    "Scholastic U1000": 0,
+    "Scholastic U600": 4
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-02-06T10:00:00-06:00",
    "end_time": "2027-02-06T20:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 3/110 spots taken (107 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1800+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "6/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-february-scholastic-open-tour-1-2027-02-06",
    "key": "2027-02-06|AGCA February Scholastic & Open Tour #1|austin-chess.com",
    "base": "agca february scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 3
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 6
     }
    ],
-   "good_fit_section": "Scholastic U1400 (1000-1399)",
+   "good_fit_section": "Scholastic U1400",
    "popular_reasons": []
   },
   "2027-02-11|18th Annual Southwest Class Championships - (Westin DFW)|chess.jliptrap.us": {
@@ -1579,10 +1650,14 @@
    "key": "2027-02-11|18th Annual Southwest Class Championships - (Westin DFW)|chess.jliptrap.us",
    "base": "th annual southwest class championships - (westin dfw)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1596,19 +1671,23 @@
    "name": "2027 Region VI Scholastic Chess Championships",
    "location": "NYOS Charter School, 12333 N Lamar Blvd, Austin, TX 78753",
    "sections": [
-    "Primary Championship (K-3)",
-    "Primary JV (K-3 U600)",
-    "Elementary Championship (K-5/6)",
-    "Elementary Varsity (K-5/6 U900)",
-    "Elementary JV (K-5/6 U500)",
-    "Middle School Championship (6-8/9)",
-    "Middle School Varsity (6-8/9 U900)",
-    "High School Championship (9-12)",
-    "High School Varsity (9-12 U900)"
+    "Primary Champ K-3",
+    "Primary JV K-3 U600",
+    "Elem Champ K-5/6",
+    "Elem Varsity U900",
+    "Elem JV U500",
+    "MS Champ 6-8/9",
+    "MS Varsity U900",
+    "HS Champ 9-12",
+    "HS Varsity U900"
    ],
    "time_control": "Championship sections: 5 rounds (rds 1-3 G/35+5, rds 4-5 G/45+5); Varsity/JV: 5 rounds G/25+5",
-   "entry_fee": "$35 early through 11/12/2026; $50 regular through Sat 1/30/2027; $55 late through Thu 2/18/2027; $65 last chance 2/19-2/20/2027 (space permitting)",
-   "registration_deadline": "2027-02-18 (late); last-chance entries 2/19-2/20 space permitting",
+   "entry_fee": {
+    "regular_until_2027-01-30": 50,
+    "late_until_2027-02-18": 55,
+    "last_chance": 65
+   },
+   "registration_deadline": "2027-02-18",
    "registration_link": "https://caissachess.net/register/11114837",
    "entry_list_link": "https://caissachess.net/register/11114837/players",
    "registered_players": null,
@@ -1619,14 +1698,18 @@
    "key": "2027-02-20|2027 Region VI Scholastic Chess Championships|austinchesstournaments.com",
    "base": "region vi scholastic chess championships",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": null
     }
    ],
-   "good_fit_section": null,
+   "good_fit_section": "Elementary/Middle School Championship (grade-based, rated) - Region VI only",
    "popular_reasons": []
   },
   "2027-02-20|2027 Texas Action (G/30,d5) Champs - (Open,U1600,U800)|chess.jliptrap.us": {
@@ -1654,10 +1737,14 @@
    "key": "2027-02-20|2027 Texas Action (G/30,d5) Champs - (Open,U1600,U800)|chess.jliptrap.us",
    "base": "texas action (g,d) champs - (open,u,u)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1684,47 +1771,45 @@
      "amount": 50.0,
      "through": "2027-02-07T23:59:00-06:00"
     },
-    "regular": {
-     "amount": 60.0,
-     "from": "2027-02-07T23:59:00-06:00",
-     "until": "2027-02-15T00:00:00-06:00"
-    },
+    "regular": 60.0,
     "late": {
      "amount": 75.0,
      "from": "2027-02-15T00:00:00-06:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-february-open-2027-02-20",
    "entry_list_link": "https://austin-chess.com/events/agca-february-open-2027-02-20",
-   "registered_players": 1,
+   "registered_players": 2,
    "players_by_section": {
-    "U800": 0,
-    "U1200": 0,
-    "U1600": 0,
+    "Open 2000+": 0,
     "U2000": 1,
-    "Open 2000+": 0
+    "U1600": 0,
+    "U1200": 1,
+    "U800": 0
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-02-20T10:00:00-06:00",
    "end_time": "2027-02-20T20:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 1/110 spots taken (109 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: This is an open event, no age limits.; Players are allowed to play up within 100 rating points for a $0.50/point fee.; Guaranteed Prize Fund: $1,275",
+   "status_notes": "2/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-february-open-2027-02-20",
    "key": "2027-02-20|AGCA February Open|austin-chess.com",
    "base": "agca february open",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 1
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 2
     }
    ],
-   "good_fit_section": "U1600 (1200-1599)",
+   "good_fit_section": "U1600",
    "popular_reasons": []
   },
   "2027-02-20|Goforth Elementary|chess.jliptrap.us": {
@@ -1750,16 +1835,20 @@
    "key": "2027-02-20|Goforth Elementary|chess.jliptrap.us",
    "base": "goforth elementary",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
    "good_fit_section": "Rated scholastic sections by rating",
    "popular_reasons": [
-    "limited/filling: probably FILL"
+    "limited/filling: \"This tournament will probably FILL well before these deadline dates.\" CheckEntries link (alpha.htm) currently shows the Dec 5 MIMS list, so no Goforth count ye"
    ]
   },
   "2027-02-20|Open Section at 2027 Region VI Championships|austinchesstournaments.com": {
@@ -1784,10 +1873,14 @@
    "key": "2027-02-20|Open Section at 2027 Region VI Championships|austinchesstournaments.com",
    "base": "open section at  region vi championships",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1815,10 +1908,14 @@
    "key": "2027-02-27|1st Annual Sugar Land Cup (Missouri City)|chess.jliptrap.us",
    "base": "st annual sugar land cup (missouri city)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1845,47 +1942,45 @@
      "amount": 40.0,
      "through": "2027-02-14T23:59:00-06:00"
     },
-    "regular": {
-     "amount": 50.0,
-     "from": "2027-02-14T23:59:00-06:00",
-     "until": "2027-02-22T00:00:00-06:00"
-    },
+    "regular": 50.0,
     "late": {
      "amount": 65.0,
      "from": "2027-02-22T00:00:00-06:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-february-scholastic-open-tour-2-2027-02-27",
    "entry_list_link": "https://austin-chess.com/events/agca-february-scholastic-open-tour-2-2027-02-27",
    "registered_players": 0,
    "players_by_section": {
-    "Scholastic U700": 0,
-    "Scholastic U1100": 0,
-    "Scholastic U1500": 0,
+    "1900+": 0,
     "Scholastic U1900": 0,
-    "1900+": 0
+    "Scholastic U1500": 0,
+    "Scholastic U1100": 0,
+    "Scholastic U700": 0
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-02-27T10:00:00-06:00",
    "end_time": "2027-02-27T20:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 0/110 spots taken (110 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1900+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "0/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-february-scholastic-open-tour-2-2027-02-27",
    "key": "2027-02-27|AGCA February Scholastic & Open Tour #2|austin-chess.com",
    "base": "agca february scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 0
     }
    ],
-   "good_fit_section": "Scholastic U1500 (1100-1499)",
+   "good_fit_section": "Scholastic U1500",
    "popular_reasons": []
   },
   "2027-03-12|Lone Star Open & Scholastic|chess.jliptrap.us": {
@@ -1909,10 +2004,14 @@
    "key": "2027-03-12|Lone Star Open & Scholastic|chess.jliptrap.us",
    "base": "lone star open & scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1940,10 +2039,14 @@
    "key": "2027-03-12|North Texas Scholastic Championships - College Station|chess.jliptrap.us",
    "base": "north texas scholastic championships - college station",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -1970,47 +2073,45 @@
      "amount": 40.0,
      "through": "2027-02-28T23:59:00-06:00"
     },
-    "regular": {
-     "amount": 50.0,
-     "from": "2027-02-28T23:59:00-06:00",
-     "until": "2027-03-08T00:00:00-06:00"
-    },
+    "regular": 50.0,
     "late": {
      "amount": 65.0,
      "from": "2027-03-08T00:00:00-06:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-march-scholastic-open-tour-1-2027-03-13",
    "entry_list_link": "https://austin-chess.com/events/agca-march-scholastic-open-tour-1-2027-03-13",
    "registered_players": 0,
    "players_by_section": {
-    "Scholastic U600": 0,
-    "Scholastic U1000": 0,
-    "Scholastic U1400": 0,
+    "1800+": 0,
     "Scholastic U1800": 0,
-    "1800+": 0
+    "Scholastic U1400": 0,
+    "Scholastic U1000": 0,
+    "Scholastic U600": 0
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-03-13T10:00:00-06:00",
    "end_time": "2027-03-13T10:00:00-06:00",
-   "status_notes": "Entry list: Participants tab on detail page; 0/110 spots taken (110 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1800+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "0/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-march-scholastic-open-tour-1-2027-03-13",
    "key": "2027-03-13|AGCA March Scholastic & Open Tour #1|austin-chess.com",
    "base": "agca march scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 0
     }
    ],
-   "good_fit_section": "Scholastic U1400 (1000-1399)",
+   "good_fit_section": "Scholastic U1400",
    "popular_reasons": []
   },
   "2027-03-20|2027 Texas Senior (50+) Championship|chess.jliptrap.us": {
@@ -2034,10 +2135,14 @@
    "key": "2027-03-20|2027 Texas Senior (50+) Championship|chess.jliptrap.us",
    "base": "texas senior (+) championship",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2065,10 +2170,14 @@
    "key": "2027-03-20|South Texas Scholastic Championships - Corpus Christi Omni Corpus Christi Hotel|chess.jliptrap.us",
    "base": "south texas scholastic championships - corpus christi omni corpus christi hotel",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2095,47 +2204,45 @@
      "amount": 40.0,
      "through": "2027-03-14T23:59:00-05:00"
     },
-    "regular": {
-     "amount": 50.0,
-     "from": "2027-03-14T23:59:00-05:00",
-     "until": "2027-03-22T00:00:00-05:00"
-    },
+    "regular": 50.0,
     "late": {
      "amount": 65.0,
      "from": "2027-03-22T00:00:00-05:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-march-scholastic-open-tour-2-2027-03-27",
    "entry_list_link": "https://austin-chess.com/events/agca-march-scholastic-open-tour-2-2027-03-27",
    "registered_players": 0,
    "players_by_section": {
-    "Scholastic U700": 0,
-    "Scholastic U1100": 0,
-    "Scholastic U1500": 0,
+    "1900+": 0,
     "Scholastic U1900": 0,
-    "1900+": 0
+    "Scholastic U1500": 0,
+    "Scholastic U1100": 0,
+    "Scholastic U700": 0
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-03-27T10:00:00-05:00",
    "end_time": "2027-03-27T10:00:00-05:00",
-   "status_notes": "Entry list: Participants tab on detail page; 0/110 spots taken (110 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1900+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "0/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-march-scholastic-open-tour-2-2027-03-27",
    "key": "2027-03-27|AGCA March Scholastic & Open Tour #2|austin-chess.com",
    "base": "agca march scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 0
     }
    ],
-   "good_fit_section": "Scholastic U1500 (1100-1499)",
+   "good_fit_section": "Scholastic U1500",
    "popular_reasons": []
   },
   "2027-03-27|Easter Weekend Tournament(s)|chess.jliptrap.us": {
@@ -2159,10 +2266,14 @@
    "key": "2027-03-27|Easter Weekend Tournament(s)|chess.jliptrap.us",
    "base": "easter weekend tournament(s)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2191,10 +2302,14 @@
    "key": "2027-03-27|Open Section at Paragon 3/27/27|austinchesstournaments.com",
    "base": "open section at paragon",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2227,10 +2342,14 @@
    "key": "2027-03-27|Paragon Scholastic 3/27/27|austinchesstournaments.com",
    "base": "paragon scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2258,10 +2377,14 @@
    "key": "2027-04-02|National High School - Schaumburg (Chicago) IL|chess.jliptrap.us",
    "base": "national high school - schaumburg (chicago) il",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2289,10 +2412,14 @@
    "key": "2027-04-09|National All-Girls - Chicago|chess.jliptrap.us",
    "base": "national all-girls - chicago",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2319,47 +2446,45 @@
      "amount": 40.0,
      "through": "2027-03-28T23:59:00-05:00"
     },
-    "regular": {
-     "amount": 50.0,
-     "from": "2027-03-28T23:59:00-05:00",
-     "until": "2027-04-04T00:00:00-05:00"
-    },
+    "regular": 50.0,
     "late": {
      "amount": 65.0,
      "from": "2027-04-04T00:00:00-05:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-april-scholastic-open-tour-1-2027-04-10",
    "entry_list_link": "https://austin-chess.com/events/agca-april-scholastic-open-tour-1-2027-04-10",
    "registered_players": 0,
    "players_by_section": {
-    "Scholastic U600": 0,
-    "Scholastic U1000": 0,
-    "Scholastic U1400": 0,
+    "1800+": 0,
     "Scholastic U1800": 0,
-    "1800+": 0
+    "Scholastic U1400": 0,
+    "Scholastic U1000": 0,
+    "Scholastic U600": 0
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-04-10T10:00:00-05:00",
    "end_time": "2027-04-10T20:00:00-05:00",
-   "status_notes": "Entry list: Participants tab on detail page; 0/110 spots taken (110 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1800+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "0/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-april-scholastic-open-tour-1-2027-04-10",
    "key": "2027-04-10|AGCA April Scholastic & Open Tour #1|austin-chess.com",
    "base": "agca april scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 0
     }
    ],
-   "good_fit_section": "Scholastic U1400 (1000-1399)",
+   "good_fit_section": "Scholastic U1400",
    "popular_reasons": []
   },
   "2027-04-10|Paetow High School, Katy|chess.jliptrap.us": {
@@ -2383,10 +2508,14 @@
    "key": "2027-04-10|Paetow High School, Katy|chess.jliptrap.us",
    "base": "paetow high school, katy",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2413,47 +2542,45 @@
      "amount": 50.0,
      "through": "2027-04-04T23:59:00-05:00"
     },
-    "regular": {
-     "amount": 60.0,
-     "from": "2027-04-04T23:59:00-05:00",
-     "until": "2027-04-12T00:00:00-05:00"
-    },
+    "regular": 60.0,
     "late": {
      "amount": 75.0,
      "from": "2027-04-12T00:00:00-05:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-april-open-2027-04-17",
    "entry_list_link": "https://austin-chess.com/events/agca-april-open-2027-04-17",
-   "registered_players": 1,
+   "registered_players": 2,
    "players_by_section": {
-    "U800": 0,
-    "U1200": 0,
+    "Open 2000+": 0,
+    "U2000": 2,
     "U1600": 0,
-    "U2000": 1,
-    "Open 2000+": 0
+    "U1200": 0,
+    "U800": 0
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-04-17T10:00:00-05:00",
    "end_time": "2027-04-17T10:00:00-05:00",
-   "status_notes": "Entry list: Participants tab on detail page; 1/110 spots taken (109 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: This is an open event, no age limits.; Players are allowed to play up within 100 rating points for a $0.50/point fee.; Guaranteed Prize Fund: $1,275",
+   "status_notes": "2/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-april-open-2027-04-17",
    "key": "2027-04-17|AGCA April Open|austin-chess.com",
    "base": "agca april open",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 1
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 2
     }
    ],
-   "good_fit_section": "U1600 (1200-1599)",
+   "good_fit_section": "U1600",
    "popular_reasons": []
   },
   "2027-04-17|T H Rogers Scholastic|chess.jliptrap.us": {
@@ -2477,10 +2604,14 @@
    "key": "2027-04-17|T H Rogers Scholastic|chess.jliptrap.us",
    "base": "t h rogers scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2508,10 +2639,14 @@
    "key": "2027-04-24|2027 Texas Quick (G/15,d0) Championship|chess.jliptrap.us",
    "base": "texas quick (g,d) championship",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2538,47 +2673,45 @@
      "amount": 40.0,
      "through": "2027-04-11T23:59:00-05:00"
     },
-    "regular": {
-     "amount": 50.0,
-     "from": "2027-04-11T23:59:00-05:00",
-     "until": "2027-04-19T00:00:00-05:00"
-    },
+    "regular": 50.0,
     "late": {
      "amount": 65.0,
      "from": "2027-04-19T00:00:00-05:00"
     },
-    "current_tier": "early_bird",
-    "member_discount_pct": 15.0,
-    "play_up_fee_per_point": 0.5
+    "member_discount_pct": 15.0
    },
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-april-scholastic-open-tour-2-2027-04-24",
    "entry_list_link": "https://austin-chess.com/events/agca-april-scholastic-open-tour-2-2027-04-24",
    "registered_players": 0,
    "players_by_section": {
-    "Scholastic U700": 0,
-    "Scholastic U1100": 0,
-    "Scholastic U1500": 0,
+    "1900+": 0,
     "Scholastic U1900": 0,
-    "1900+": 0
+    "Scholastic U1500": 0,
+    "Scholastic U1100": 0,
+    "Scholastic U700": 0
    },
    "uscf_rated": true,
    "fide_rated": false,
    "start_time": "2027-04-24T10:00:00-05:00",
    "end_time": "2027-04-24T10:00:00-05:00",
-   "status_notes": "Entry list: Participants tab on detail page; 0/110 spots taken (110 remaining); player cap 110; Current fee tier: early bird; Registration open (on-site account login required); Eligibility: Open section is 1900+ and Scholastic is all other sections. Only players who are 18 years of age or under can play the scholastic sections.; Players are allowed to play up within 100 rating points for a $0.50/point fee.",
+   "status_notes": "0/110 spots; registration open",
    "detail_url": "https://austin-chess.com/events/agca-april-scholastic-open-tour-2-2027-04-24",
    "key": "2027-04-24|AGCA April Scholastic & Open Tour #2|austin-chess.com",
    "base": "agca april scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-19",
+     "registered_players": 0
     }
    ],
-   "good_fit_section": "Scholastic U1500 (1100-1499)",
+   "good_fit_section": "Scholastic U1500",
    "popular_reasons": []
   },
   "2027-04-24|Catholic Schools (only) Championship - Strake Jesuit|chess.jliptrap.us": {
@@ -2602,10 +2735,14 @@
    "key": "2027-04-24|Catholic Schools (only) Championship - Strake Jesuit|chess.jliptrap.us",
    "base": "catholic schools (only) championship - strake jesuit",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2633,10 +2770,14 @@
    "key": "2027-04-30|National Elementary - Columbus, OH|chess.jliptrap.us",
    "base": "national elementary - columbus, oh",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2664,10 +2805,14 @@
    "key": "2027-05-08|Aldine ISD (only) Championship - Bamberg Center|chess.jliptrap.us",
    "base": "aldine isd (only) championship - bamberg center",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
@@ -2695,15 +2840,149 @@
    "key": "2027-05-14|National Middle School - Round Rock, TX (Kalahari)|chess.jliptrap.us",
    "base": "national middle school - round rock, tx (kalahari)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "history": [
     {
      "run": "2026-12-03",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-19",
      "registered_players": null
     }
    ],
    "good_fit_section": null,
    "popular_reasons": []
+  },
+  "2026-12-16|Longhorn Chess Wednesdays|austinchesstournaments.com": {
+   "site": "austinchesstournaments.com",
+   "date": "2026-12-16",
+   "name": "Longhorn Chess Wednesdays",
+   "key": "2026-12-16|Longhorn Chess Wednesdays|austinchesstournaments.com",
+   "base": "longhorn chess wednesdays",
+   "first_seen": "2026-12-19",
+   "history": [
+    {
+     "run": "2026-12-19",
+     "registered_players": null
+    }
+   ],
+   "popular_reasons": [],
+   "good_fit_section": null,
+   "location": "Taco Bell, 1545 N US Hwy 183, Leander, TX 78641",
+   "sections": null,
+   "time_control": "G/25;d5, 3 games/night",
+   "entry_fee": null,
+   "registration_deadline": null,
+   "registration_link": null,
+   "entry_list_link": null,
+   "registered_players": null,
+   "players_by_section": null,
+   "uscf_rated": null,
+   "status_notes": "Weekly every Wednesday 6-9pm; sections/fee not listed; contact longhornchess25@gmail.com / Facebook",
+   "detail_url": "https://www.austinchesstournaments.com/longhorn-chess-wednesdays/",
+   "end_date": "2026-12-16",
+   "last_seen": "2026-12-19"
+  },
+  "2026-12-19|Beans & Boards - Richmond (Dec 19, 2:30pm)|chess.jliptrap.us": {
+   "site": "chess.jliptrap.us",
+   "date": "2026-12-19",
+   "name": "Beans & Boards - Richmond (Dec 19, 2:30pm)",
+   "key": "2026-12-19|Beans & Boards - Richmond (Dec 19, 2:30pm)|chess.jliptrap.us",
+   "base": "beans & boards richmond (dec , : pm)",
+   "first_seen": "2026-12-19",
+   "history": [
+    {
+     "run": "2026-12-19",
+     "registered_players": null
+    }
+   ],
+   "popular_reasons": [],
+   "good_fit_section": null,
+   "location": "Beans & Brews, Richmond, TX",
+   "sections": null,
+   "time_control": "3SS G/25;d5",
+   "entry_fee": null,
+   "registration_deadline": null,
+   "registration_link": "https://jh1167.wixforms.com/f/7536666198390342698",
+   "entry_list_link": null,
+   "registered_players": null,
+   "players_by_section": null,
+   "uscf_rated": null,
+   "status_notes": "Foundation Chess (FDN); details site blocked by network proxy. Previous Beans & Boards capped at 24 players.",
+   "detail_url": "https://www.foundationchess.org/post/beans-and-boards-december-19-20-2026",
+   "end_date": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "2026-12-20|Beans & Boards - Richmond (Dec 20, 9:30am)|chess.jliptrap.us": {
+   "site": "chess.jliptrap.us",
+   "date": "2026-12-20",
+   "name": "Beans & Boards - Richmond (Dec 20, 9:30am)",
+   "key": "2026-12-20|Beans & Boards - Richmond (Dec 20, 9:30am)|chess.jliptrap.us",
+   "base": "beans & boards richmond (dec , : am)",
+   "first_seen": "2026-12-19",
+   "history": [
+    {
+     "run": "2026-12-19",
+     "registered_players": null
+    }
+   ],
+   "popular_reasons": [],
+   "good_fit_section": null,
+   "location": "Beans & Brews, Richmond, TX",
+   "sections": null,
+   "time_control": "3SS G/25;d5",
+   "entry_fee": null,
+   "registration_deadline": null,
+   "registration_link": "https://jh1167.wixforms.com/f/7536666198268707881",
+   "entry_list_link": null,
+   "registered_players": null,
+   "players_by_section": null,
+   "uscf_rated": null,
+   "status_notes": "Foundation Chess (FDN); details site blocked by network proxy. Previous Beans & Boards capped at 24 players.",
+   "detail_url": "https://www.foundationchess.org/post/beans-and-boards-december-19-20-2026",
+   "end_date": "2026-12-20",
+   "last_seen": "2026-12-19"
+  },
+  "2027-01-24|TCA Region V Scholastic Championship|chess.jliptrap.us": {
+   "site": "chess.jliptrap.us",
+   "date": "2027-01-24",
+   "name": "TCA Region V Scholastic Championship",
+   "key": "2027-01-24|TCA Region V Scholastic Championship|chess.jliptrap.us",
+   "base": "tca region v scholastic championship",
+   "first_seen": "2026-12-19",
+   "history": [
+    {
+     "run": "2026-12-19",
+     "registered_players": null
+    }
+   ],
+   "popular_reasons": [],
+   "good_fit_section": "Grade sections (Elementary K-5/K-6 or Middle School K-8) - rated scholastic, Texas State Scholastic qualifier",
+   "location": "Ismaili Center Houston - Social Hall, 2323 Allen Pkwy, Houston, TX",
+   "sections": [
+    "Primary K-1",
+    "Primary K-3",
+    "Elementary K-5",
+    "Elementary K-6",
+    "Middle School K-8",
+    "High School K-12"
+   ],
+   "time_control": "5SS G/25;d5 (one day)",
+   "entry_fee": {
+    "package": 50,
+    "includes": "entry + t-shirt + water bottle + TCA membership"
+   },
+   "registration_deadline": "2027-01-22",
+   "registration_link": "https://www.kingregistration.com/event/REGIONV2027ISMAILI",
+   "entry_list_link": "https://www.kingregistration.com/entrylist/REGIONV2027ISMAILI",
+   "registered_players": null,
+   "players_by_section": null,
+   "uscf_rated": true,
+   "status_notes": "Region V residents/students only (incl. Harris, Fort Bend). No on-site registration; T-shirt sizes due 1/16. Entry list on kingregistration (blocked by network proxy).",
+   "detail_url": null,
+   "end_date": "2027-01-24",
+   "last_seen": "2026-12-19"
   }
  }
 }
