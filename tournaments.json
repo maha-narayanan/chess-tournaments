@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-21",
+ "last_run": "2026-12-22",
  "key_format": "date|name|site",
  "tournaments": {
   "2026-12-04|Poison Pawns 2026 Club Championship|chess.jliptrap.us": {
@@ -2525,7 +2525,7 @@
    "organizer_code": "FDN",
    "key": "2026-12-21|Chess Camp! Katy or Sugar Land|chess.jliptrap.us",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-14",
@@ -2537,6 +2537,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ]
@@ -2574,10 +2578,10 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-january-scholastic-open-tour-1-2027-01-09",
    "entry_list_link": "https://austin-chess.com/events/agca-january-scholastic-open-tour-1-2027-01-09",
-   "registered_players": 36,
+   "registered_players": 40,
    "players_by_section": {
-    "Scholastic U600": 6,
-    "Scholastic U1000": 4,
+    "Scholastic U600": 7,
+    "Scholastic U1000": 7,
     "Scholastic U1400": 7,
     "Scholastic U1800": 8,
     "1800+": 11
@@ -2591,7 +2595,7 @@
    "key": "2027-01-09|AGCA January Scholastic & Open Tour #1|austin-chess.com",
    "base": "agca january scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -2676,11 +2680,15 @@
     {
      "run": "2026-12-21",
      "registered_players": 36
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 40
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
    "popular_reasons": [
-    "36 registered"
+    "40 registered"
    ]
   },
   "2027-01-09|Cedar Park January Scholastic Tournament|austinchesstournaments.com": {
@@ -2709,7 +2717,7 @@
    "key": "2027-01-09|Cedar Park January Scholastic Tournament|austinchesstournaments.com",
    "base": "cedar park january scholastic tournament",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -2790,11 +2798,15 @@
     {
      "run": "2026-12-21",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": null
     }
    ],
    "good_fit_section": "K-12 Elite (1200+) - kids at bottom of section",
    "popular_reasons": [
-    "limited/filling: filled"
+    "recurring: capped at 120, organizer says past events always filled"
    ]
   },
   "2027-01-09|Wharton Academy Scholastic|chess.jliptrap.us": {
@@ -2820,7 +2832,7 @@
    "key": "2027-01-09|Wharton Academy Scholastic|chess.jliptrap.us",
    "base": "wharton academy scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -2901,6 +2913,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 158
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 158
     }
    ],
    "good_fit_section": "Rated scholastic sections by rating",
@@ -2925,11 +2941,11 @@
    "registration_deadline": "Online through 2027-01-15; onsite if space available",
    "registration_link": "https://www.austinchesstournaments.com/product/2027-austin-winter-open-registration/",
    "entry_list_link": "https://www.austinchesstournaments.com/2027-austin-winter-open-entries/",
-   "registered_players": 98,
+   "registered_players": 100,
    "players_by_section": {
-    "Championship 1900+": 25,
-    "Reserve 1300-1899": 48,
-    "Club U1300": 25
+    "Championship (1900+, FIDE rated)": 25,
+    "Reserve (1300-1899)": 49,
+    "Club (U1300)": 26
    },
    "uscf_rated": true,
    "status_notes": "Limit 120 per section. Prize fund stated inconsistently ($6200 guaranteed in overview, $6500 100% guaranteed in prizes section, $6600+ on list page). Top section FIDE rated.",
@@ -2937,7 +2953,7 @@
    "key": "2027-01-15|2027 Austin Winter Open - 1/15/27-1/18/27|austinchesstournaments.com",
    "base": "austin winter open - -",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -3022,11 +3038,15 @@
     {
      "run": "2026-12-21",
      "registered_players": 98
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 100
     }
    ],
    "good_fit_section": "Club U1300 (or Reserve 1300-1899 with +$50 play-up)",
    "popular_reasons": [
-    "98 registered"
+    "100 registered"
    ]
   },
   "2027-01-15|Bellaire Midwinter FIDE|chess.jliptrap.us": {
@@ -3049,10 +3069,14 @@
    "detail_url": "https://www.texaschesscenter.com/tournaments?event=bellaire-midwinter-fide-2027-01-15",
    "key": "2027-01-15|Bellaire Midwinter FIDE|chess.jliptrap.us",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -3206,7 +3230,7 @@
    "key": "2027-01-23|Open Section at Paragon 1/23/27|austinchesstournaments.com",
    "base": "open section at paragon",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -3286,6 +3310,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -3318,7 +3346,7 @@
    "key": "2027-01-23|Paragon Scholastic 1/23/27|austinchesstournaments.com",
    "base": "paragon scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -3398,6 +3426,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -3433,7 +3465,7 @@
    "organizer_code": "PP",
    "key": "2027-01-24|TCA Region V Scholastic Championship - 2323 Allen Pkwy|chess.jliptrap.us",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-14",
@@ -3446,6 +3478,10 @@
     {
      "run": "2026-12-21",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": null
     }
    ]
   },
@@ -3455,7 +3491,7 @@
    "name": "TCA Region V Scholastic Championship",
    "key": "2027-01-24|TCA Region V Scholastic Championship|chess.jliptrap.us",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "popular_reasons": [],
    "good_fit_section": "Grade-based rated scholastic sections (Elementary K-5/K-6 or Middle K-8 by grade)",
    "location": "Ismaili Center Houston - Social Hall, 2323 Allen Parkway, Houston, TX (Poison Pawns Chess Club)",
@@ -3523,6 +3559,10 @@
     {
      "run": "2026-12-21",
      "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": null
     }
    ]
   },
@@ -3570,7 +3610,7 @@
    "key": "2027-01-29|AGCA FIDE Winter Open 2027|austin-chess.com",
    "base": "agca fide winter open",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -3654,6 +3694,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": 18
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": 18
     }
    ],
@@ -3686,7 +3730,7 @@
    "key": "2027-01-29|AGCA FIDE Winter Open|austinchesstournaments.com",
    "base": "agca fide winter open",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -3771,6 +3815,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 18
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 18
     }
    ],
    "good_fit_section": null,
@@ -3800,7 +3848,7 @@
    "key": "2027-01-30|27 th Klein Winter Scholastic at Klein High School|chess.jliptrap.us",
    "base": "th klein winter scholastic at klein high school",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -3881,14 +3929,17 @@
     {
      "run": "2026-12-21",
      "registered_players": 270
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 270
     }
    ],
    "good_fit_section": "Rated scholastic sections by rating (Advanced section: site contradicts itself)",
    "popular_reasons": [
     "27th annual, HCA says it will probably fill",
     "limited/filling: probably FILL",
-    "270 registered",
-    "filling fast: 237 -> 270 since 2026-12-20"
+    "270 registered"
    ]
   },
   "2027-01-30|AGCA Winter Scholastic 2027|austin-chess.com": {
@@ -3921,9 +3972,9 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
    "entry_list_link": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
-   "registered_players": 4,
+   "registered_players": 5,
    "players_by_section": {
-    "Scholastic U1200": 4,
+    "Scholastic U1200": 5,
     "Scholastic U1600": 0
    },
    "uscf_rated": true,
@@ -3935,7 +3986,7 @@
    "key": "2027-01-30|AGCA Winter Scholastic 2027|austin-chess.com",
    "base": "agca winter scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4020,6 +4071,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 4
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 5
     }
    ],
    "good_fit_section": "Scholastic U1600 (1200-1599)",
@@ -4040,9 +4095,9 @@
    "registration_deadline": null,
    "registration_link": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
    "entry_list_link": "https://austin-chess.com/events/agca-winter-scholastic-2027-2027-01-29",
-   "registered_players": 4,
+   "registered_players": 5,
    "players_by_section": {
-    "Scholastic U1200": 4,
+    "Scholastic U1200": 5,
     "Scholastic U1600": 0
    },
    "uscf_rated": true,
@@ -4051,7 +4106,7 @@
    "key": "2027-01-30|AGCA Winter Scholastic|austinchesstournaments.com",
    "base": "agca winter scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4136,6 +4191,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 4
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 5
     }
    ],
    "good_fit_section": "Scholastic U1600 (1200-1599)",
@@ -4162,7 +4221,7 @@
    "key": "2027-01-30|Chess Studio January Scholastic|chess.jliptrap.us",
    "base": "chess studio january scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4242,6 +4301,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -4269,7 +4332,7 @@
    "key": "2027-01-31|Houston Family Team Championship 2027|chess.jliptrap.us",
    "base": "houston family team championship",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4349,6 +4412,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -4405,7 +4472,7 @@
    "key": "2027-02-06|AGCA February Scholastic & Open Tour #1|austin-chess.com",
    "base": "agca february scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4490,6 +4557,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 6
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 6
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -4516,7 +4587,7 @@
    "key": "2027-02-11|18th Annual Southwest Class Championships - (Westin DFW)|chess.jliptrap.us",
    "base": "th annual southwest class championships - (westin dfw)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4596,6 +4667,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -4632,7 +4707,7 @@
    "key": "2027-02-20|2027 Region VI Scholastic Chess Championships|austinchesstournaments.com",
    "base": "region vi scholastic chess championships",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4712,6 +4787,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -4743,7 +4822,7 @@
    "key": "2027-02-20|2027 Texas Action (G/30,d5) Champs - (Open,U1600,U800)|chess.jliptrap.us",
    "base": "texas action (g,d) champs - (open,u,u)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4823,6 +4902,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -4879,7 +4962,7 @@
    "key": "2027-02-20|AGCA February Open|austin-chess.com",
    "base": "agca february open",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -4964,6 +5047,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 3
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 3
     }
    ],
    "good_fit_section": "U1600 (1200-1599)",
@@ -4992,7 +5079,7 @@
    "key": "2027-02-20|Goforth Elementary|chess.jliptrap.us",
    "base": "goforth elementary",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5072,6 +5159,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": 0
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": 0
     }
    ],
@@ -5102,7 +5193,7 @@
    "key": "2027-02-20|Open Section at 2027 Region VI Championships|austinchesstournaments.com",
    "base": "open section at  region vi championships",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5182,6 +5273,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -5209,7 +5304,7 @@
    "key": "2027-02-27|1st Annual Sugar Land Cup (Missouri City)|chess.jliptrap.us",
    "base": "st annual sugar land cup (missouri city)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5289,6 +5384,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -5345,7 +5444,7 @@
    "key": "2027-02-27|AGCA February Scholastic & Open Tour #2|austin-chess.com",
    "base": "agca february scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5430,6 +5529,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 2
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 2
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
@@ -5456,7 +5559,7 @@
    "key": "2027-03-12|Lone Star Open & Scholastic|chess.jliptrap.us",
    "base": "lone star open & scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5536,6 +5639,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -5563,7 +5670,7 @@
    "key": "2027-03-12|North Texas Scholastic Championships - College Station|chess.jliptrap.us",
    "base": "north texas scholastic championships - college station",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5643,6 +5750,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -5699,7 +5810,7 @@
    "key": "2027-03-13|AGCA March Scholastic & Open Tour #1|austin-chess.com",
    "base": "agca march scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5784,6 +5895,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -5810,7 +5925,7 @@
    "key": "2027-03-20|2027 Texas Senior (50+) Championship|chess.jliptrap.us",
    "base": "texas senior (+) championship",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5890,6 +6005,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -5917,7 +6036,7 @@
    "key": "2027-03-20|South Texas Scholastic Championships - Corpus Christi Omni Corpus Christi Hotel|chess.jliptrap.us",
    "base": "south texas scholastic championships - corpus christi omni corpus christi hotel",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -5997,6 +6116,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -6053,7 +6176,7 @@
    "key": "2027-03-27|AGCA March Scholastic & Open Tour #2|austin-chess.com",
    "base": "agca march scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -6138,6 +6261,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 1
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 1
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
@@ -6164,7 +6291,7 @@
    "key": "2027-03-27|Easter Weekend Tournament(s)|chess.jliptrap.us",
    "base": "easter weekend tournament(s)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -6244,6 +6371,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -6272,7 +6403,7 @@
    "key": "2027-03-27|Open Section at Paragon 3/27/27|austinchesstournaments.com",
    "base": "open section at paragon",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -6352,6 +6483,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -6384,7 +6519,7 @@
    "key": "2027-03-27|Paragon Scholastic 3/27/27|austinchesstournaments.com",
    "base": "paragon scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -6464,6 +6599,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -6491,7 +6630,7 @@
    "key": "2027-04-02|National High School - Schaumburg (Chicago) IL|chess.jliptrap.us",
    "base": "national high school - schaumburg (chicago) il",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -6571,6 +6710,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -6598,7 +6741,7 @@
    "key": "2027-04-09|National All-Girls - Chicago|chess.jliptrap.us",
    "base": "national all-girls - chicago",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -6678,6 +6821,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -6734,7 +6881,7 @@
    "key": "2027-04-10|AGCA April Scholastic & Open Tour #1|austin-chess.com",
    "base": "agca april scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -6819,6 +6966,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 0
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 0
     }
    ],
    "good_fit_section": "Scholastic U1400 (1000-1399)",
@@ -6845,7 +6996,7 @@
    "key": "2027-04-10|Paetow High School, Katy|chess.jliptrap.us",
    "base": "paetow high school, katy",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -6925,6 +7076,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -6981,7 +7136,7 @@
    "key": "2027-04-17|AGCA April Open|austin-chess.com",
    "base": "agca april open",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -7066,6 +7221,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 3
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 3
     }
    ],
    "good_fit_section": "U1600 (1200-1599)",
@@ -7092,7 +7251,7 @@
    "key": "2027-04-17|T H Rogers Scholastic|chess.jliptrap.us",
    "base": "t h rogers scholastic",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -7172,6 +7331,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -7199,7 +7362,7 @@
    "key": "2027-04-24|2027 Texas Quick (G/15,d0) Championship|chess.jliptrap.us",
    "base": "texas quick (g,d) championship",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -7279,6 +7442,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -7335,7 +7502,7 @@
    "key": "2027-04-24|AGCA April Scholastic & Open Tour #2|austin-chess.com",
    "base": "agca april scholastic & open tour",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -7420,6 +7587,10 @@
     {
      "run": "2026-12-21",
      "registered_players": 1
+    },
+    {
+     "run": "2026-12-22",
+     "registered_players": 1
     }
    ],
    "good_fit_section": "Scholastic U1500 (1100-1499)",
@@ -7446,7 +7617,7 @@
    "key": "2027-04-24|Catholic Schools (only) Championship - Strake Jesuit|chess.jliptrap.us",
    "base": "catholic schools (only) championship - strake jesuit",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -7526,6 +7697,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -7553,7 +7728,7 @@
    "key": "2027-04-30|National Elementary - Columbus, OH|chess.jliptrap.us",
    "base": "national elementary - columbus, oh",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -7633,6 +7808,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -7660,7 +7839,7 @@
    "key": "2027-05-08|Aldine ISD (only) Championship - Bamberg Center|chess.jliptrap.us",
    "base": "aldine isd (only) championship - bamberg center",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -7740,6 +7919,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
@@ -7767,7 +7950,7 @@
    "key": "2027-05-14|National Middle School - Round Rock, TX (Kalahari)|chess.jliptrap.us",
    "base": "national middle school - round rock, tx (kalahari)",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "history": [
     {
      "run": "2026-12-03",
@@ -7847,6 +8030,10 @@
     },
     {
      "run": "2026-12-21",
+     "registered_players": null
+    },
+    {
+     "run": "2026-12-22",
      "registered_players": null
     }
    ],
